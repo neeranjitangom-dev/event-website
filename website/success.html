@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Success</title>
+</head>
+
+<body>
+
+<h2>Registration Successful 🎉</h2>
+
+<div id="result"></div>
+
+<script>
+let data = JSON.parse(localStorage.getItem("user"));
+
+if (data) {
+  document.getElementById("result").innerHTML =
+    "Name: " + data.name + "<br>" +
+    "Phone: " + data.phone + "<br>" +
+    "Event: " + data.event;
+}
+</script>
+
+</body>
+</html>

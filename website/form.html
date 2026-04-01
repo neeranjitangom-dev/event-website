@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+</head>
+
+<body>
+
+<h2 id="eventName"></h2>
+
+<!-- INPUT FIELDS -->
+<input type="text" id="name" placeholder="Enter your name"><br><br>
+<input type="text" id="phone" placeholder="Enter phone number"><br><br>
+
+<!-- SUBMIT BUTTON -->
+<button onclick="submitForm()">Submit</button>
+
+<!-- SHOW SELECTED EVENT -->
+<script>
+document.getElementById("eventName").innerText =
+  "Registering for: " + localStorage.getItem("event");
+</script>
+
+<!-- CONNECT JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
